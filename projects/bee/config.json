@@ -1,0 +1,46 @@
+{
+  "nome_do_projeto": "bee",
+  "nome_exibido_na_arte": "BEE NEWS",
+  "assinatura_da_marca": "Bee On Crypto",
+
+  "identidade_visual": {
+    "paleta_de_cores": {
+      "fundo_azul": "#B4C5E0",
+      "fundo_amarelo": "#F5C842",
+      "fundo_laranja": "#E8A030",
+      "fundo_azul_claro": "#D4E0F0",
+      "texto_principal": "#000000",
+      "texto_secundario": "#4A4A4A",
+      "destaque": "#F5C842",
+      "destaque_secundario": "#E8A030",
+      "badge_borda": "#F5C842",
+      "badge_fundo": "transparent",
+      "highlight_bg": "#F5C842",
+      "highlight_text": "#000000"
+    },
+    "tipografia": {
+      "headline": "Elza",
+      "corpo": "ElzaText",
+      "peso_headline": "bold",
+      "peso_corpo": "normal",
+      "fontes_dir": "C:/Users/lucas/Downloads/bee identidade visual/Fonte"
+    },
+    "logotipo": "C:/Users/lucas/Downloads/bee identidade visual/Logo/PNG/Bee On Crypto - Logo - Preto.png",
+    "posicao_do_logo": "bottom-right",
+    "selo_editoria": true
+  },
+
+  "tom_editorial": "informativo, direto, moderno",
+  "categorias_editoriais": [
+    "blockchain", "cripto", "regulação", "mercado",
+    "tecnologia", "DeFi", "stablecoins", "CBDC",
+    "tokenização", "segurança", "ETF", "Bitcoin", "Ethereum"
+  ],
+
+  "templates_disponiveis": ["bee-news"],
+  "template_ativo": "bee-news",
+
+  "formatos_saida": [
+    { "nome": "feed", "largura": 1080, "altura": 1350 }
+  ]
+}

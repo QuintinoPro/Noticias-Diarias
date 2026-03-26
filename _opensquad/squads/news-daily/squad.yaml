@@ -1,0 +1,60 @@
+name: news-daily
+description: "Squad de automação diária de notícias cripto/blockchain. Pesquisa, curadoria, geração de artes e distribuição."
+version: 1.0.0
+
+pipeline:
+  - step: 1
+    agent: pesquisador
+    action: "Pesquisar notícias do dia usando WebSearch com as queries definidas em src/research/sources.js. Coletar título, URL, snippet e fonte de cada resultado."
+    output: "research_results.json"
+    tools:
+      - WebSearch
+      - WebFetch
+      - rss-agent-discovery
+
+  - step: 2
+    agent: analista
+    action: "Processar resultados via Node.js: agrupar pautas similares, pontuar relevância (scorer.js), selecionar alta prioridade."
+    input: "research_results.json"
+    output: "approved_news.json"
+    tools:
+      - Bash (node)
+
+  - step: 3
+    agent: editor
+    action: "Gerar headlines profissionais, subtítulos e dados estruturados para cada notícia aprovada. Aplicar princípios de copywriting e headline-formulas."
+    input: "approved_news.json"
+    output: "editorial_data.json"
+    tools:
+      - copywriting
+      - headline-formulas
+
+  - step: 4
+    agent: designer
+    action: "Gerar artes visuais para cada notícia. Usar ai-image-generation como método primário, canvas local como fallback."
+    input: "editorial_data.json"
+    output: "generated_arts/"
+    tools:
+      - ai-image-generation
+      - social-media
+      - Bash (node renderer.js)
+
+  - step: 5
+    agent: distribuidor
+    action: "Fazer upload das artes no Google Drive, registrar no Google Sheets, organizar por data."
+    input: "generated_arts/"
+    output: "drive_links.json"
+    tools:
+      - mcp__gdrive__createFolder
+      - mcp__gdrive__uploadFile
+      - mcp__gdrive__appendSpreadsheetRows
+
+  - step: 6
+    type: checkpoint
+    action: "Apresentar relatório final ao usuário com ranking, notícias aprovadas, artes geradas e links do Drive."
+
+settings:
+  max_news_per_day: 5
+  min_score_for_art: 70
+  project: default
+  output_format: "1080x1080"

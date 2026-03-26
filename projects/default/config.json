@@ -1,0 +1,47 @@
+{
+  "nome_do_projeto": "default",
+  "nome_exibido_na_arte": "CRYPTO NEWS",
+  "assinatura_da_marca": "Curadoria diária de notícias cripto",
+
+  "identidade_visual": {
+    "paleta_de_cores": {
+      "fundo_principal": "#0a0a0a",
+      "fundo_secundario": "#0d1b2a",
+      "texto_principal": "#ffffff",
+      "texto_secundario": "#8b9cb5",
+      "destaque": "#00d4ff",
+      "destaque_secundario": "#7b2ff7",
+      "overlay": "rgba(0,0,0,0.65)"
+    },
+    "tipografia": {
+      "headline": "Arial Black",
+      "corpo": "Arial",
+      "peso_headline": "bold",
+      "peso_corpo": "normal"
+    },
+    "logotipo": null,
+    "posicao_do_logo": "top-left",
+    "selo_editoria": true
+  },
+
+  "tom_editorial": "informativo e direto",
+  "categorias_editoriais": [
+    "blockchain",
+    "cripto",
+    "regulação",
+    "mercado",
+    "tecnologia",
+    "DeFi",
+    "stablecoins",
+    "CBDC",
+    "tokenização",
+    "segurança"
+  ],
+
+  "templates_disponiveis": ["padrao"],
+  "template_ativo": "padrao",
+
+  "formatos_saida": [
+    { "nome": "feed", "largura": 1080, "altura": 1080 }
+  ]
+}

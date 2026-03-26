@@ -1,0 +1,6 @@
+agent_id,agent_name,role,agent_file
+pesquisador,Pesquisador,Busca e coleta de notícias em múltiplas fontes,agents/pesquisador.agent.md
+analista,Analista,Agrupamento e scoring de relevância,agents/analista.agent.md
+editor,Editor,Curadoria editorial e geração de textos,agents/editor.agent.md
+designer,Designer,Geração visual das artes,agents/designer.agent.md
+distribuidor,Distribuidor,Upload e organização no Google Drive,agents/distribuidor.agent.md
